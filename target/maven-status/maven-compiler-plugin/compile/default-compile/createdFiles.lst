@@ -1,0 +1,11 @@
+com\assessment\waitlist\model\OfferingSnapshot.class
+com\assessment\waitlist\model\OperationStatus.class
+com\assessment\waitlist\repository\InMemoryLearnerRepository.class
+com\assessment\waitlist\repository\InMemoryOfferingRepository.class
+com\assessment\waitlist\Main.class
+com\assessment\waitlist\model\OperationResult.class
+com\assessment\waitlist\model\CourseOffering.class
+com\assessment\waitlist\repository\LearnerRepository.class
+com\assessment\waitlist\service\WaitlistService.class
+com\assessment\waitlist\model\Learner.class
+com\assessment\waitlist\repository\OfferingRepository.class
